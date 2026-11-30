@@ -26,7 +26,7 @@ Tú ──> /director <tarea>
 |---|---|
 | Chats: `/director`, `/asistente`, `/evals` | `.claude/commands/` |
 | 17 especialistas (ventas, contenido, datos, n8n, proformas…) | `.claude/agents/` |
-| Skills `autocorreccion` y `mision` | `.claude/skills/` |
+| Skills `autocorreccion`, `mision`, `post-writer` y `voice-builder` (estas dos de [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills), MIT, adaptadas) | `.claude/skills/` |
 | Mapa de todo lo que existe (si no está aquí, no existe) | `_Equipo/FEATURE_MAP.md` |
 | Rúbricas de calidad, una por tipo de salida | `_Equipo/Calidad/rubricas/` |
 | Rutinas programadas | `_Equipo/Rutinas/` |

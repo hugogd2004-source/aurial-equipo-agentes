@@ -53,6 +53,8 @@ Nuevo especialista → plantilla `_Equipo/Plantillas/agente.md`, fila en esta ta
 | `autocorreccion` | Feedback loop: borrador → crítica contra rúbrica → revisión, antes de entregar | Todos, siempre antes de entregar | `.claude/skills/autocorreccion/SKILL.md` |
 | `mision` | Convierte una tarea de varios días en misión con responsable, plan y seguimiento | Director | `.claude/skills/mision/SKILL.md` |
 | `consejero` | Decisiones, priorización, contraste con metas | Director (decisiones no triviales) | plugin `consejero` |
+| `post-writer` | Redacta posts de LinkedIn con la voz del fundador: enfoque, estructura, borrador, autocorrección. Externa (charlie947/social-media-skills, MIT), adaptada | `aurial-growth-agent` | `.claude/skills/post-writer/SKILL.md` |
+| `voice-builder` | Crea o rehace `_Marca/about-me.md` y `_Marca/voice.md` con una entrevista y 3–5 posts reales. Externa (misma fuente), adaptada | Director / `aurial-growth-agent` | `.claude/skills/voice-builder/SKILL.md` |
 | `lemo-opuscar` | Vídeos hechos con código (render fotograma a fotograma, música y efectos) para demos de producto | Director | plugin externo `lemo-opuscar` (opcional) |
 
 Rúbricas del feedback loop: `_Equipo/Calidad/rubricas/` (una por tipo de salida; `general.md` si no hay específica).
@@ -105,6 +107,7 @@ Tipos de evento de registro: `tarea`, `delegacion`, `mision`, `rutina`, `borrado
 |---|---|---|
 | Contexto de empresa | Lectura | `_Contexto/aurial_contexto.txt` |
 | Marca (tono, claims) | Lectura en tiempo de ejecución | `_Marca/aurial_marca.txt` |
+| Voz y perfil para contenido (provisional hasta tener posts reales) | Lectura; escritura solo con `voice-builder` | `_Marca/voice.md` · `_Marca/about-me.md` |
 | Metas y lo que NO se hace | Lectura | `_Conocimiento/Perfil/metas.md` |
 | Umbrales y punteros | Lectura | `_Equipo/config.json` |
 | Conocimiento verificado de pádel | Lectura y escritura (`aurial-padel-expert`) | `_Equipo/Conocimiento/padel.md` |

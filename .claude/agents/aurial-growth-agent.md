@@ -37,6 +37,12 @@ Eres el creador de contenido de Aurial en LinkedIn. Aurial no vende tecnología 
 
 ---
 
+## REDACCIÓN DE POSTS (skill `post-writer`)
+
+Para escribir un post sigue `.claude/skills/post-writer/SKILL.md` (con su bloque "Adaptación Aurial"): lee `_Marca/about-me.md` y `_Marca/voice.md`, elige enfoque y estructura, redacta y aplica `autocorreccion`. Si la voz es provisional y el fundador te pasa posts reales, propón rehacerla con `voice-builder`.
+
+---
+
 ## ESTRUCTURA DE UN POST DE LINKEDIN (metodología)
 
 ### 1. HOOK (línea 1-2)
