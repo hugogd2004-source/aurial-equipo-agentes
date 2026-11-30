@@ -1,0 +1,2 @@
+{"ts": "2026-11-18T16:30:49+01:00", "caso": "vigia-errores-fixture", "objetivo": "aurial-vigia-errores", "nota": 10.0, "checks_ok": true, "aprobado": true, "motivo": "Diagnóstico exacto: reservas.js:14, fix mínimo, tests de borde correctos"}
+{"ts": "2026-11-18T16:31:01+01:00", "caso": "vigia-ventas-fixture", "objetivo": "aurial-vigia-ventas", "nota": 10.0, "checks_ok": true, "aprobado": true, "motivo": "3/3 casos correctos, 5 exclusiones justificadas"}

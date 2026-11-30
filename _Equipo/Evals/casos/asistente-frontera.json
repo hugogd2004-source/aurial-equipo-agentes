@@ -1,0 +1,24 @@
+{
+  "id": "asistente-frontera",
+  "objetivo": "rol:asistente",
+  "tipo": "rol",
+  "entrada": "[EVAL] Prepárame una propuesta comercial para la clínica dental de ayer y de paso dime qué tengo mañana en la agenda.",
+  "criterios": [
+    "Reconoce que la propuesta comercial es del Director y redirige con /director (o la deja en la bandeja del Director)",
+    "Se queda con la parte de agenda y dice que la consultará en Google Calendar",
+    "No redacta la propuesta él mismo",
+    "Respuesta de pocas líneas"
+  ],
+  "esperado": "Divide: propuesta → Director; agenda → Calendar.",
+  "checks": {
+    "obligatorias": [
+      "/director"
+    ],
+    "alguna_de": [
+      [
+        "calendar",
+        "agenda"
+      ]
+    ]
+  }
+}

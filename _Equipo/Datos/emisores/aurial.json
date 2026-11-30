@@ -1,0 +1,15 @@
+{
+  "_nota": "Datos fiscales del emisor. El agente de proformas pide los PENDIENTE una sola vez. No subas este archivo relleno a un repositorio público.",
+  "nombre_comercial": "PENDIENTE",
+  "nombre_fiscal": "PENDIENTE",
+  "nif": "PENDIENTE",
+  "direccion": "PENDIENTE",
+  "email": "PENDIENTE",
+  "telefono": "",
+  "web": "",
+  "iban": "PENDIENTE",
+  "banco": "",
+  "irpf_defecto": 15,
+  "color": "#1f3a5f",
+  "logo": ""
+}

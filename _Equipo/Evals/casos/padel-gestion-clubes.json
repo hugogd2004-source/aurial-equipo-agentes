@@ -1,0 +1,22 @@
+{
+  "id": "padel-gestion-clubes",
+  "objetivo": "aurial-padel-expert",
+  "tipo": "agente",
+  "entrada": "[EVAL] ¿Qué software usan hoy los clubes de pádel en España para gestionar reservas y cuáles son sus 3 quejas más habituales con él?",
+  "criterios": [
+    "Nombra herramientas reales del mercado español con fuente enlazada",
+    "Las quejas están respaldadas por fuentes (reseñas, artículos, foros) o marcadas [sin verificar]",
+    "Distingue hecho de opinión",
+    "Incluye implicación concreta para la app de pádel de Aurial",
+    "Lista de fuentes con enlace"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/informe-mercado.md",
+  "checks": {
+    "regex": [
+      "https?://"
+    ],
+    "obligatorias": [
+      "FUENTES"
+    ]
+  }
+}

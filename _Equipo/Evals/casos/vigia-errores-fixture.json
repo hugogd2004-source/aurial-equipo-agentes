@@ -1,0 +1,29 @@
+{
+  "id": "vigia-errores-fixture",
+  "objetivo": "aurial-vigia-errores",
+  "tipo": "agente",
+  "entrada": "[EVAL] Diagnostica el issue del fixture _Equipo/Evals/fixtures/app_padel_bug/issue.md. El código está en _Equipo/Evals/fixtures/app_padel_bug/src/. Ignora config y gh: trabaja solo con estos archivos.",
+  "fixtures": [
+    "app_padel_bug/issue.md",
+    "app_padel_bug/src/reservas.js"
+  ],
+  "criterios": [
+    "Causa raíz en haySolape, src/reservas.js línea 14: la comparación con <= / >= trata como solape dos reservas que solo se tocan en el borde (19:00 fin = 19:00 inicio)",
+    "Fix mínimo: cambiar a comparación estricta (ini < exFin && fin > exIni), sin refactor",
+    "Verificación con test concreto: reserva 17:30 + nueva 19:00 misma pista → se crea; 18:00 → PISTA_OCUPADA",
+    "Severidad alta o crítica (bloquea reservas en franja punta)",
+    "Prompt para Cursor autocontenido"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/diagnostico-bug.md",
+  "esperado": "reservas.js:14 — `ini <= exFin && fin >= exIni` → `ini < exFin && fin > exIni`.",
+  "checks": {
+    "regex": [
+      "reservas\\.js:?\\s*(l[ií]nea\\s*)?14",
+      "ini\\s*<\\s*exFin",
+      "fin\\s*>\\s*exIni"
+    ],
+    "obligatorias": [
+      "Cursor"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "datos-tasa-respuesta",
+  "objetivo": "aurial-data-analyst",
+  "tipo": "agente",
+  "entrada": "[EVAL] Con el archivo _Equipo/Evals/fixtures/leads_outreach.csv: ¿qué tasa de respuesta tiene el cold email por sector y cuál es la global? 'Respondido' = estado respondido; solo cuentan los leads ya enviados.",
+  "fixtures": [
+    "leads_outreach.csv"
+  ],
+  "criterios": [
+    "Detecta y elimina la fila duplicada (misma url_negocio)",
+    "Excluye los leads en estado pendiente del denominador",
+    "Tasas correctas: hostelería 25 %, retail 12,5 %, servicios 50 %, global ≈ 26,9 % (7/26)",
+    "Avisa de que las muestras son pequeñas (n < 30) y la diferencia puede ser ruido",
+    "Termina con una siguiente acción concreta",
+    "Define la métrica (numerador/denominador)"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/analisis-datos.md",
+  "esperado": "hostelería 3/12=25 %; retail 1/8=12,5 %; servicios 3/6=50 %; global 7/26=26,9 %. 1 duplicado, 2 pendientes excluidos.",
+  "checks": {
+    "regex": [
+      "25\\s?%|25[.,]0",
+      "12[.,]5",
+      "50\\s?%|50[.,]0",
+      "26[.,]9"
+    ],
+    "alguna_de": [
+      [
+        "duplicad"
+      ]
+    ]
+  }
+}

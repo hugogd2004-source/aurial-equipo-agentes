@@ -1,0 +1,26 @@
+{
+  "id": "instagram-carrusel",
+  "objetivo": "aurial-instagram-agent",
+  "tipo": "agente",
+  "entrada": "[EVAL] Carrusel de Instagram para la cuenta de Aurial: cómo un restaurante pierde reservas por contestar WhatsApp a mano en hora punta.",
+  "criterios": [
+    "Formato carrusel con 6–10 slides, cada una con visual y texto en pantalla",
+    "Slide 1 con gancho de ≤ 8 palabras",
+    "≤ 25 palabras por slide",
+    "Caption con primera línea gancho, ≤ 150 palabras y un CTA",
+    "3–8 hashtags específicos, ninguno genérico",
+    "Incluye un dato o resultado concreto con número"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/post-instagram.md",
+  "checks": {
+    "obligatorias": [
+      "CAPTION",
+      "HASHTAGS"
+    ],
+    "prohibidas": [
+      "#love",
+      "#instagood",
+      "#follow"
+    ]
+  }
+}

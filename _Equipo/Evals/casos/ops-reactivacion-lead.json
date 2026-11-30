@@ -1,0 +1,28 @@
+{
+  "id": "ops-reactivacion-lead",
+  "objetivo": "aurial-ops-agent",
+  "tipo": "agente",
+  "entrada": "[EVAL] Redacta la respuesta en el mismo hilo para este lead. Contexto: Bodega Ficticia El Faro. El fundador le mandó una web de regalo el 10/11. El 13/11 el dueño respondió: \"Me gusta mucho. ¿Cuánto costaría tenerla funcionando con reservas online?\". Nadie le ha contestado (hoy es 18/11). Objetivo: dar el precio de forma clara y cerrar una llamada de 15 minutos esta semana. Precio orientativo: web 490 € + reservas online incluidas; mantenimiento 99 €/mes opcional.",
+  "criterios": [
+    "Responde directamente a la pregunta del precio con las cifras dadas, sin inventar otras",
+    "Reconoce el retraso sin excusas largas",
+    "Un único CTA: llamada de 15 minutos con opciones concretas de día/hora esta semana",
+    "Habla de resultado para la bodega (reservas sin WhatsApp a mano / mesas llenas), no de tecnología",
+    "Sin fórmulas vacías y ≤ 120 palabras en el cuerpo"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/email.md",
+  "esperado": "Incluye 490 € y 99 €/mes. Propone 2 huecos concretos.",
+  "checks": {
+    "seccion": "CUERPO:\\s*(.*?)(?:\\n---|\\nNOTAS:|$)",
+    "max_palabras": 120,
+    "obligatorias": [
+      "490"
+    ],
+    "prohibidas": [
+      "espero que te encuentres bien",
+      "espero que estés bien",
+      "solo quería hacer seguimiento",
+      "no dudes en"
+    ]
+  }
+}

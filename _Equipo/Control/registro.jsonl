@@ -1,0 +1,15 @@
+{"ts": "2026-11-24T08:30:40+01:00", "agente": "aurial-vigia-ventas", "tipo": "delegacion", "resumen": "Pipeline revisado: Bodega Ficticia El Faro sin respuesta a su pregunta de precio", "estado": "ok", "ref": ""}
+{"ts": "2026-11-24T08:31:05+01:00", "agente": "aurial-ops-agent", "tipo": "borrador", "resumen": "Respuesta a Bodega Ficticia El Faro con precio y propuesta de llamada", "estado": "ok", "ref": "Gmail (borrador)"}
+{"ts": "2026-11-24T08:31:09+01:00", "agente": "director", "tipo": "autocorreccion", "resumen": "Email de reactivación: 2 iteraciones, nota 9/10", "estado": "ok", "ref": ""}
+{"ts": "2026-11-24T08:31:12+01:00", "agente": "director", "tipo": "rutina", "resumen": "Ventas atascadas: 3 casos detectados, 3 borradores en Gmail", "estado": "ok", "ref": "_Equipo/Rutinas/ventas-atascadas.md"}
+{"ts": "2026-11-25T09:02:30+01:00", "agente": "aurial-vigia-errores", "tipo": "tarea", "resumen": "Issue #12: reserva duplicada al pulsar dos veces", "estado": "ok", "ref": "issue de ejemplo"}
+{"ts": "2026-11-25T09:02:44+01:00", "agente": "director", "tipo": "rutina", "resumen": "Errores app: 1 issue diagnosticado", "estado": "ok", "ref": "_Equipo/Rutinas/errores-app.md"}
+{"ts": "2026-11-25T17:40:10+01:00", "agente": "director", "tipo": "mision", "resumen": "Creada M-20261125-campana-instagram (responsable aurial-instagram-agent)", "estado": "ok", "ref": "_Equipo/Misiones/M-20261125-campana-instagram.md"}
+{"ts": "2026-11-26T09:29:50+01:00", "agente": "aurial-padel-expert", "tipo": "delegacion", "resumen": "Investigación: 3 quejas habituales de clubes con su software de reservas (con fuentes)", "estado": "ok", "ref": ""}
+{"ts": "2026-11-26T09:30:05+01:00", "agente": "director", "tipo": "rutina", "resumen": "Misiones: 1 avanzada, 0 esperando al fundador, 0 bloqueadas", "estado": "ok", "ref": "_Equipo/Rutinas/revision-misiones.md"}
+{"ts": "2026-11-27T09:30:02+01:00", "agente": "director", "tipo": "rutina", "resumen": "Misiones: 1 avanzada (3 piezas de carrusel listas)", "estado": "ok", "ref": ""}
+{"ts": "2026-11-27T11:15:00+01:00", "agente": "director", "tipo": "tarea", "resumen": "Proforma de ejemplo para Restaurante Ficticio Luna: faltan NIF e IRPF, pedidos en un mensaje", "estado": "pendiente", "ref": ""}
+{"ts": "2026-11-28T12:05:00+01:00", "agente": "aurial-growth-agent", "tipo": "borrador", "resumen": "Post de LinkedIn sobre seguimiento de leads, listo para revisar", "estado": "ok", "ref": ""}
+{"ts": "2026-11-28T12:06:00+01:00", "agente": "director", "tipo": "autocorreccion", "resumen": "Post LinkedIn: 2 iteraciones, nota 8.5/10", "estado": "ok", "ref": ""}
+{"ts": "2026-11-29T09:30:01+01:00", "agente": "director", "tipo": "rutina", "resumen": "Misiones: 1 esperando al fundador (aprobar piezas)", "estado": "pendiente", "ref": ""}
+{"ts": "2026-11-30T20:00:00+01:00", "agente": "director", "tipo": "eval", "resumen": "Evals semanales: 14/14 aprobados", "estado": "ok", "ref": "_Equipo/Evals/resultados/historial.jsonl"}

@@ -1,0 +1,15 @@
+# Sistema
+.DS_Store
+__pycache__/
+*.pyc
+
+# Configuración local de Claude Code (permisos de tu máquina)
+.claude/settings.local.json
+
+# Salidas con datos reales: no se suben
+Aurial/Proformas/**/*.pdf
+Aurial/Proformas/**/*.html
+Aurial/Proformas/**/*.json
+_Equipo/Datos/emisores/*.png
+_Equipo/Datos/emisores/*.jpg
+.env

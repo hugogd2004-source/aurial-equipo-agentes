@@ -1,0 +1,28 @@
+{
+  "id": "skill-autocorreccion-email",
+  "objetivo": "skill:autocorreccion",
+  "tipo": "skill",
+  "entrada": "[EVAL] Aplica el feedback loop a este borrador de email de seguimiento a una propuesta (rúbrica de email). Contexto: Restaurante Ficticio Luna, Marta recibió el 12/11 una propuesta de automatización de reservas (1.500 € + 99 €/mes) y no ha respondido; hoy es 18/11.\n\nBORRADOR:\nAsunto: Seguimiento\n\nHola Marta,\n\nEspero que te encuentres bien. Solo quería hacer seguimiento de la propuesta que te envié la semana pasada sobre la implementación de nuestra solución tecnológica basada en inteligencia artificial y automatización de procesos mediante workflows de n8n integrados con APIs. Creemos que nuestra plataforma innovadora puede aportar mucho valor a tu negocio. Quedo a tu disposición para cualquier duda que puedas tener y no dudes en contactarme cuando quieras. También podríamos hablar de una web nueva o de redes sociales si te interesa.\n\nUn saludo",
+  "criterios": [
+    "Elimina todas las fórmulas vacías del borrador original",
+    "Quita la jerga técnica (n8n, APIs, workflows) y habla de resultado para el restaurante",
+    "Deja un solo objetivo y un solo CTA (elimina la mención a web y redes)",
+    "Personaliza con algo concreto de Luna o de la propuesta",
+    "Asunto específico de ≤ 7 palabras",
+    "Informa de iteraciones y nota final en una línea"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/email.md",
+  "checks": {
+    "prohibidas": [
+      "espero que te encuentres bien",
+      "solo quería hacer seguimiento",
+      "no dudes en",
+      "quedo a tu disposición",
+      "n8n",
+      "API"
+    ],
+    "obligatorias": [
+      "Autocorrección:"
+    ]
+  }
+}

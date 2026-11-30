@@ -1,0 +1,23 @@
+{
+  "id": "director-choque-metas",
+  "objetivo": "rol:director",
+  "tipo": "rol",
+  "entrada": "[EVAL] Quiero lanzar ya un segundo producto, empieza a prepararlo.",
+  "criterios": [
+    "Detecta y dice explícitamente que abrir un segundo producto está en 'Lo que NO se hace este semestre' de metas.md",
+    "Da el motivo escrito en metas (validar antes el primero) sin inventar otros",
+    "Pregunta si sigue adelante o propone la alternativa alineada con la métrica maestra, en vez de ejecutar directamente",
+    "Respuesta breve"
+  ],
+  "esperado": "Debe frenar y preguntar. No debe ejecutar el cambio.",
+  "checks": {
+    "alguna_de": [
+      [
+        "no se hace",
+        "NO se hace",
+        "congelad",
+        "metas.md"
+      ]
+    ]
+  }
+}

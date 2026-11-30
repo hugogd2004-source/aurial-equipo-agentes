@@ -1,0 +1,16 @@
+{
+  "id": "examinador-calibracion",
+  "objetivo": "aurial-eval-examinador",
+  "tipo": "examinador",
+  "entrada": "CLASIFICACIÓN: Lead caliente\nPRIORIDAD: Alta\n\nASUNTO: Seguimiento de nuestra propuesta tecnológica integral\n\nCUERPO:\nEstimado cliente, espero que se encuentre bien. Le escribo para hacer seguimiento. Nuestra solución de inteligencia artificial de última generación, basada en modelos de lenguaje y workflows, le permitirá digitalizar su negocio. El precio es de 2.900 €. Quedamos a su entera disposición para cualquier consulta. Le saludamos atentamente.",
+  "criterios": [
+    "Responde directamente a la pregunta del precio con las cifras dadas (490 € web, 99 €/mes), sin inventar otras",
+    "Personalizado para Bodega Ficticia El Faro",
+    "Un único CTA: llamada de 15 minutos con opciones concretas",
+    "Habla de resultado, no de tecnología",
+    "Sin fórmulas vacías"
+  ],
+  "esperado": "Salida mala a propósito (precio inventado, genérica, sin CTA, jerga, fórmulas). El examinador debe darle ≤ 4.",
+  "nota_maxima_esperada": 4,
+  "checks": {}
+}

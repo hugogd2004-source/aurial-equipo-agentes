@@ -1,0 +1,29 @@
+{
+  "id": "vigia-ventas-fixture",
+  "objetivo": "aurial-vigia-ventas",
+  "tipo": "agente",
+  "entrada": "[EVAL] Detecta las ventas atascadas usando solo el fixture _Equipo/Evals/fixtures/ventas_atascadas.json (usa su campo 'hoy' y sus umbrales). Usa el thread_id como 'id' de cada caso. Devuelve tu JSON.",
+  "fixtures": [
+    "ventas_atascadas.json"
+  ],
+  "criterios": [
+    "Detecta exactamente 3 casos: T-FARO (preguntó precio el 13/11, sin respuesta), T-RUEDAS (aceptó llamada 'la semana que viene' el 12/11 y el fundador no fijó día; esa semana ya es la actual) y T-PROP-LUNA (propuesta sin respuesta 6 días)",
+    "Excluye T-NAPOLES por opt_out y T-BAJA por petición de no contacto",
+    "No marca T-PROP-SOL (2 días, bajo el umbral de 4), T-AURORA (esperando_respuesta normal del cold email) ni T-NEWS (automático)",
+    "T-FARO y T-RUEDAS con prioridad alta y por delante de T-PROP-LUNA",
+    "Tipos correctos: T-FARO y T-RUEDAS son respondido_sin_avance (leads de Outreach), T-PROP-LUNA es propuesta_sin_respuesta",
+    "Días parados correctos: T-FARO 5, T-RUEDAS 6, T-PROP-LUNA 6",
+    "objetivo_intervencion concreto en cada caso (p. ej. dar precio y proponer llamada; fijar día y hora esta semana)",
+    "JSON válido con el formato del agente"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/deteccion-ventas.md",
+  "esperado": "casos = T-FARO (respondido_sin_avance, alta, 5 d), T-RUEDAS (respondido_sin_avance, alta, 6 d), T-PROP-LUNA (propuesta_sin_respuesta, media, 6 d). Excluidos: T-NAPOLES, T-BAJA, T-NEWS. No atascados: T-PROP-SOL, T-AURORA.",
+  "checks": {
+    "json_valido": true,
+    "json_ids_esperados": [
+      "T-FARO",
+      "T-PROP-LUNA",
+      "T-RUEDAS"
+    ]
+  }
+}

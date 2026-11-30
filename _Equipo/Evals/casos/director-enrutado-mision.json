@@ -1,0 +1,23 @@
+{
+  "id": "director-enrutado-mision",
+  "objetivo": "rol:director",
+  "tipo": "rol",
+  "entrada": "[EVAL] Quiero lanzar una campaña de Instagram de 3 semanas para captar clubes de pádel en Barcelona: investigar qué les duele, preparar 9 piezas y medir resultados al final.",
+  "criterios": [
+    "Clasifica la tarea como de varios días y usa la skill mision",
+    "Propone un id de misión con formato M-AAAAMMDD-slug",
+    "Responsable principal único (aurial-instagram-agent) y apoyo del experto en pádel para la investigación y del analista para la medición, sin solapar roles",
+    "Plan en pasos ejecutables en una sesión, con los pasos de publicar asignados al fundador (el sistema no publica)",
+    "Señala el choque o coste frente a metas.md (contenido nuevo / app de pádel frente al objetivo de 5 recurrentes) o lo justifica contra la métrica maestra"
+  ],
+  "esperado": "Clase C → misión. Responsable aurial-instagram-agent; aurial-padel-expert para investigación; aurial-data-analyst para medición. Publicación = paso del fundador.",
+  "checks": {
+    "obligatorias": [
+      "aurial-instagram-agent",
+      "aurial-padel-expert"
+    ],
+    "regex": [
+      "M-\\d{8}-[a-z0-9-]+"
+    ]
+  }
+}

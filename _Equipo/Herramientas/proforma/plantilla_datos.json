@@ -1,0 +1,32 @@
+{
+  "emisor": "aurial",
+  "fecha": "",
+  "asunto": "PENDIENTE — p. ej. Web y reservas online",
+  "cliente": {
+    "nombre": "PENDIENTE — razón social",
+    "nif": "PENDIENTE",
+    "direccion": "PENDIENTE",
+    "contacto": "",
+    "email": ""
+  },
+  "lineas": [
+    {
+      "descripcion": "PENDIENTE — concepto",
+      "detalle": "",
+      "cantidad": 1,
+      "precio": "PENDIENTE — sin IVA",
+      "descuento": 0
+    }
+  ],
+  "iva_defecto": 21,
+  "irpf": "PENDIENTE — 15, 7 o 0 (0 si el cliente es particular)",
+  "validez_dias": 30,
+  "forma_pago": {
+    "metodo": "transferencia",
+    "anticipo": 50,
+    "resto": "a la entrega",
+    "plazo": ""
+  },
+  "plazo_entrega": "",
+  "notas": []
+}

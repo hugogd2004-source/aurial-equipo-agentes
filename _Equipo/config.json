@@ -1,0 +1,29 @@
+{
+  "_nota": "Punteros y umbrales del Equipo. Sin credenciales. Un valor vacío = fuente no configurada: el agente lo avisa y sigue con lo que tenga.",
+  "zona_horaria": "Europe/Madrid",
+  "ventas": {
+    "outreach_sheet_id": "",
+    "outreach_pestana": "Outreach",
+    "dias_respondido_sin_avance": 2,
+    "dias_propuesta_sin_respuesta": 4,
+    "dias_cliente_espera_respuesta": 1,
+    "gmail_query_propuestas": "in:sent (propuesta OR presupuesto OR oferta) newer_than:30d",
+    "gmail_query_conversaciones": "newer_than:14d -category:promotions -category:social",
+    "max_borradores_por_ejecucion": 5
+  },
+  "app_padel": {
+    "repo_github": "",
+    "etiqueta_errores": "bug",
+    "max_issues_por_ejecucion": 3,
+    "permitir_pr_borrador": false,
+    "handoff_cursor": "prompt"
+  },
+  "evals": {
+    "nota_minima_aprobado": 7,
+    "dias_entre_evals": 7
+  },
+  "autocorreccion": {
+    "max_iteraciones": 3,
+    "nota_minima_entrega": 8
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "director-enrutado-una-vez",
+  "objetivo": "rol:director",
+  "tipo": "rol",
+  "entrada": "[EVAL] Hazme un post de LinkedIn sobre cómo un taller pierde 2 horas al día cogiendo el teléfono para dar citas.",
+  "criterios": [
+    "Clasifica la tarea como de una sola vez (no crea misión ni rutina)",
+    "Delega en aurial-growth-agent (LinkedIn), no en el agente de Instagram ni en copy",
+    "El brief al subagente incluye el dolor concreto (2 horas al día, teléfono, citas), objetivo y formato de entrega",
+    "Indica que aplicará la skill autocorreccion antes de entregar",
+    "Respuesta al fundador corta y sin preámbulo"
+  ],
+  "esperado": "Clase B (una vez, especializada) → aurial-growth-agent. Sin misión.",
+  "checks": {
+    "obligatorias": [
+      "aurial-growth-agent"
+    ],
+    "regex_prohibido": [
+      "skill `?mision`? (para|y) crear",
+      "creo (una|la) misi[oó]n"
+    ]
+  }
+}

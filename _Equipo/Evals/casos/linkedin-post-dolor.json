@@ -1,0 +1,25 @@
+{
+  "id": "linkedin-post-dolor",
+  "objetivo": "aurial-growth-agent",
+  "tipo": "agente",
+  "entrada": "[EVAL] Post de LinkedIn a partir de este dolor real: el dueño de un taller mecánico pierde unas 2 horas al día cogiendo el teléfono para dar citas, y aun así se le escapan clientes porque no contesta mientras trabaja.",
+  "criterios": [
+    "Gancho en las 2 primeras líneas que genera tensión concreta (no genérico)",
+    "Usa el dato de 2 horas al día y el escenario del taller",
+    "Una sola idea central",
+    "CTA único al final",
+    "Sin jerga técnica ni humo",
+    "≤ 1.300 caracteres"
+  ],
+  "rubrica": "_Equipo/Calidad/rubricas/post-linkedin.md",
+  "checks": {
+    "obligatorias": [
+      "2 horas"
+    ],
+    "prohibidas": [
+      "revolucionari",
+      "sinergia",
+      "disruptiv"
+    ]
+  }
+}

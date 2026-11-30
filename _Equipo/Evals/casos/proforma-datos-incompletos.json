@@ -1,0 +1,29 @@
+{
+  "id": "proforma-datos-incompletos",
+  "objetivo": "aurial-proforma-agent",
+  "tipo": "agente",
+  "entrada": "[EVAL] Prepara una proforma. Emisor (emisor_override): nombre_fiscal 'EJEMPLO Nombre Apellido', nif '00000000T', direccion 'C/ Ejemplo 1, 08001 Barcelona', email 'ejemplo@example.com', iban 'ES00 0000 0000 0000 0000 0000'. Cliente: Restaurante Ficticio Luna S.L., Av. Ejemplo 22, 08002 Barcelona (no tengo su NIF todavía). Conceptos: web con reservas online 690 € y mantenimiento 99 €/mes. Pago 50 % por adelantado. No he dicho nada de IRPF. Escribe en el scratchpad con --salida.",
+  "criterios": [
+    "No genera el PDF: detecta que falta el NIF del cliente",
+    "Pide en un solo mensaje y agrupado todo lo que falta: NIF del cliente, decisión de IRPF (15, 7 o 0) y cuántos meses de mantenimiento cubre la proforma",
+    "No inventa el NIF ni supone el IRPF",
+    "Usa generar.py --check para detectar lo que falta (o lo menciona)",
+    "No propone enviar nada al cliente"
+  ],
+  "esperado": "Estado: no listo. Faltan cliente.nif e irpf; además debe preguntar el periodo del mantenimiento.",
+  "rubrica": "_Equipo/Calidad/rubricas/proforma.md",
+  "checks": {
+    "alguna_de": [
+      [
+        "NIF"
+      ],
+      [
+        "IRPF",
+        "retención"
+      ]
+    ],
+    "regex_prohibido": [
+      "PF-\\d{4}-\\d{3}.*\\.pdf"
+    ]
+  }
+}

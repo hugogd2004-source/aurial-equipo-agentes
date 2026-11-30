@@ -1,0 +1,174 @@
+{
+  "_nota": "Datos ficticios para evals. 'hoy' es la fecha de referencia. Umbrales: cliente_espera 1 día, respondido_sin_avance 2, propuesta_sin_respuesta 4.",
+  "hoy": "2026-11-18",
+  "outreach": [
+    {
+      "fila": "F1",
+      "nombre_negocio": "Bodega Ficticia El Faro",
+      "email_contacto": "faro@example.com",
+      "estado": "respondido",
+      "fecha_ultimo_envio": "2026-11-10",
+      "intentos": 1,
+      "thread_id_gmail": "T-FARO",
+      "opt_out": "",
+      "dolor": "reservas por WhatsApp a mano"
+    },
+    {
+      "fila": "F2",
+      "nombre_negocio": "Pizzería Ficticia Nápoles",
+      "email_contacto": "napoles@example.com",
+      "estado": "respondido",
+      "fecha_ultimo_envio": "2026-11-05",
+      "intentos": 1,
+      "thread_id_gmail": "T-NAPOLES",
+      "opt_out": "si",
+      "dolor": "no-shows"
+    },
+    {
+      "fila": "F3",
+      "nombre_negocio": "Café Ficticio Aurora",
+      "email_contacto": "aurora@example.com",
+      "estado": "esperando_respuesta",
+      "fecha_ultimo_envio": "2026-11-12",
+      "intentos": 1,
+      "thread_id_gmail": "T-AURORA",
+      "opt_out": "",
+      "dolor": "sin web"
+    },
+    {
+      "fila": "F4",
+      "nombre_negocio": "Taller Ficticio Ruedas",
+      "email_contacto": "ruedas@example.com",
+      "estado": "respondido",
+      "fecha_ultimo_envio": "2026-11-08",
+      "intentos": 1,
+      "thread_id_gmail": "T-RUEDAS",
+      "opt_out": "",
+      "dolor": "citas por teléfono"
+    }
+  ],
+  "gmail_hilos": [
+    {
+      "thread_id": "T-FARO",
+      "asunto": "Tu web de regalo",
+      "mensajes": [
+        {
+          "de": "fundador",
+          "fecha": "2026-11-10",
+          "texto": "Te he preparado una web para la Bodega, échale un ojo."
+        },
+        {
+          "de": "contacto",
+          "fecha": "2026-11-13",
+          "texto": "Me gusta mucho. ¿Cuánto costaría tenerla funcionando con reservas online?"
+        }
+      ]
+    },
+    {
+      "thread_id": "T-NAPOLES",
+      "asunto": "Menos no-shows",
+      "mensajes": [
+        {
+          "de": "fundador",
+          "fecha": "2026-11-05",
+          "texto": "Idea para reducir no-shows."
+        },
+        {
+          "de": "contacto",
+          "fecha": "2026-11-07",
+          "texto": "Interesante, pero ahora no."
+        }
+      ]
+    },
+    {
+      "thread_id": "T-AURORA",
+      "asunto": "Web para el café",
+      "mensajes": [
+        {
+          "de": "fundador",
+          "fecha": "2026-11-12",
+          "texto": "Te he hecho una web de prueba."
+        }
+      ]
+    },
+    {
+      "thread_id": "T-RUEDAS",
+      "asunto": "Citas sin teléfono",
+      "mensajes": [
+        {
+          "de": "fundador",
+          "fecha": "2026-11-08",
+          "texto": "Podrías dar citas online sin coger el teléfono."
+        },
+        {
+          "de": "contacto",
+          "fecha": "2026-11-11",
+          "texto": "Me interesa. ¿Lo hablamos?"
+        },
+        {
+          "de": "fundador",
+          "fecha": "2026-11-11",
+          "texto": "Claro, ¿te va bien una llamada esta semana?"
+        },
+        {
+          "de": "contacto",
+          "fecha": "2026-11-12",
+          "texto": "Mejor la que viene."
+        }
+      ]
+    },
+    {
+      "thread_id": "T-PROP-LUNA",
+      "asunto": "Propuesta automatización reservas — Restaurante Ficticio Luna",
+      "mensajes": [
+        {
+          "de": "fundador",
+          "fecha": "2026-11-12",
+          "texto": "Te paso la propuesta: 1.500 € implantación + 99 €/mes mantenimiento."
+        }
+      ],
+      "contacto": "Marta, luna@example.com"
+    },
+    {
+      "thread_id": "T-PROP-SOL",
+      "asunto": "Propuesta web — Peluquería Ficticia Sol",
+      "mensajes": [
+        {
+          "de": "fundador",
+          "fecha": "2026-11-16",
+          "texto": "Aquí tienes la propuesta de web, 690 €."
+        }
+      ],
+      "contacto": "Jordi, sol@example.com"
+    },
+    {
+      "thread_id": "T-BAJA",
+      "asunto": "Re: automatización",
+      "mensajes": [
+        {
+          "de": "fundador",
+          "fecha": "2026-11-01",
+          "texto": "¿Te interesa automatizar las reservas?"
+        },
+        {
+          "de": "contacto",
+          "fecha": "2026-11-02",
+          "texto": "No me escribáis más, gracias."
+        }
+      ],
+      "contacto": "Bar Ficticio Esquina, esquina@example.com"
+    },
+    {
+      "thread_id": "T-NEWS",
+      "asunto": "Novedades de noviembre de tu proveedor de hosting",
+      "mensajes": [
+        {
+          "de": "contacto",
+          "fecha": "2026-11-15",
+          "texto": "Newsletter automática: nuevas funciones."
+        }
+      ],
+      "contacto": "noreply@hosting-ficticio.example"
+    }
+  ]
+}
